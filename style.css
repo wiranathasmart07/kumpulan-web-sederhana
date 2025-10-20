@@ -1,0 +1,149 @@
+*, html {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+    min-height: 100vh;
+    width: 100vw;
+    display: flex; /* Tambahkan ini agar body menjadi flex container */
+    flex-direction: column; /* Atur arah flex menjadi kolom */
+}
+
+.container {
+    background-color: white;
+    /* min-height: 100vh; */ /* Hapus atau sesuaikan, karena body sudah flex */
+    width: 100vw;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1; /* Biarkan container mengisi sisa ruang yang tersedia */
+}
+
+.navbar {
+    background-color: rgb(8, 8, 8);
+    width: 100%;
+    height: 10vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.ul {
+    display: flex;
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+.li {
+    margin: 0 15px;
+}
+
+.ul a {
+    display: block;
+    padding: 10px 20px;
+    color: aqua;
+    text-decoration: none;
+    font-size: 20px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    border-radius: 50px;
+}
+
+.ul a:hover {
+    background-color:rgb(46, 41, 41);
+   color:gold;
+}
+
+.logo {
+    height: 50vh;
+    background-color: aqua;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.img-logo {
+    width: 30%;
+    height: auto;
+    max-width: 300px;
+    display: block;
+}
+
+/* KELOMPOKKAN JUDUL DI DALAM SATU DIV UNTUK PENGATURAN YANG LEBIH MUDAH */
+.main-titles { /* Tambahkan div baru di HTML untuk ini */
+    display: flex;
+    flex-direction: column; /* Susun judul secara vertikal */
+    justify-content: center; /* Pusatkan secara vertikal */
+    align-items: center; /* Pusatkan secara horizontal */
+    flex-grow: 1; /* Biarkan mengisi ruang vertikal yang tersisa */
+    text-align: center; /* Pastikan teks di dalamnya rata tengah */
+    padding: 20px; /* Tambahkan padding agar tidak terlalu mepet */
+}
+
+.h1-one, .h1-two, .h1-three {
+    color: black; /* Pastikan warnanya hitam sesuai screenshot */
+    margin: 10px 0; /* Memberi jarak antar judul */
+    /* Hapus display flex, justify-content, align-items, padding dari sini,
+       karena sudah diatur di .main-titles */
+}
+
+/* .h1-space { (Hapus kelas ini dari CSS karena tidak lagi diperlukan)
+    height: 10vh;
+} */
+
+
+/* PERBAIKAN UTAMA DI SINI UNTUK FOOTER */
+.content-selection {
+    display: flex;
+    flex-direction: column; /* Susun konten di dalam footer secara vertikal */
+    background-color: rgb(8, 8, 8); /* Latar belakang hitam untuk seluruh blok ini */
+    color: white; /* Warna teks default putih */
+    padding: 20px; /* Padding di sekitar konten */
+    width: 100%;
+    box-sizing: border-box; /* Pastikan padding masuk dalam lebar */
+    /* margin-top: 100px; */ /* Hapus margin-top, gunakan flex-grow di .main-titles sebagai gantinya */
+}
+
+.content-selection hr {
+    border: none;
+    border-top: 1px solid white; /* Garis pemisah putih */
+    margin: 15px 0; /* Jarak atas dan bawah dari HR */
+}
+
+.p-space-one {
+    /* Hapus display flex, justify-content, align-items dari sini,
+       karena teksnya akan menjadi satu blok paragraf */
+    background-color: rgb(8, 8, 8); /* Pastikan latar belakang tetap hitam */
+    color: rgb(129, 119, 119);
+    font-size: 14px;
+    width: 100%;
+    /* padding: 10px 20px; (Padding sudah diatur di .content-selection) */
+    text-align: center; /* Pusatkan teks paragraf */
+    box-sizing: border-box;
+}
+
+/* Modifikasi pada span aqua agar teksnya terpusat dengan baik */
+.p-space-one span {
+    display: block; /* Agar span mengambil baris penuh untuk rata tengah */
+    margin-bottom: 5px; /* Jarak antara teks aqua dan baris berikutnya */
+}
+
+body.abouthtml{
+    background-color: aqua;
+}
+
+
+.aeron {
+    border-radius: 25px 0 25px 0;
+    border: 3px solid black;
+    display: flex;
+    justify-content: center;
+}
+
+
+
+body.mynaturehtml{
+    background-color: rgb(116, 248, 233);
+}
